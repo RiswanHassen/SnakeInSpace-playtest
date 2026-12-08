@@ -1,0 +1,355 @@
+RH-NC-1.0 — Non-Commercial License with Attribution
+====================================================
+
+Work:        SnakeInSpace (Probespiel-Fassung)
+Copyright:   (c) 2026 Riswan Hassen <riswanhassen@proton.me>
+License:     RH-NC-1.0
+SPDX:        LicenseRef-RH-NC-1.0
+Version:     1.0 of 2026-09-07
+
+BINDING LANGUAGE: The German text in the file LICENSE is the only binding
+version of this license. This English text is a convenience translation. Where
+the two differ, the German text governs.
+
+
+PREAMBLE (not part of the license terms)
+
+This is a source-available license. It is not an open source license within the
+meaning of the Open Source Definition, and not a free software license. The
+source is open, non-commercial use is free of charge and generous in scope, and
+commercial use requires a separate license on the standard terms set out in §5.
+This license is incompatible with copyleft licenses such as the GPL; material
+under this license cannot be incorporated into GPL works.
+
+The idea in one sentence: anyone who uses, studies, modifies and shares the work
+may do so freely — anyone who earns money with it shares with its author.
+
+
+### §1 Definitions
+
+(1) "Work" means the software SnakeInSpace (Probespiel-Fassung), including source code, documentation,
+    configuration, example and design files, in any version accompanied by this
+    license, together with any adaptation of it.
+
+(2) "Licensor" means Riswan Hassen, reachable at riswanhassen@proton.me.
+
+(3) "You" means any natural or legal person exercising rights under this license.
+
+(4) "Credits" means the places where a work customarily states its origin; §3(1)
+    lists them exhaustively.
+
+(5) "Non-commercial use" means use by
+
+    a) natural persons for private purposes, including learning, experimenting
+       and developing the work further for themselves;
+    b) schools, universities and comparable educational institutions in
+       teaching, study and training;
+    c) research, unless it is contract or collaborative research funded by a
+       commercial entity, and unless the results accrue exclusively to a
+       commercial entity;
+    d) organisations recognised as charitable, benevolent or religious
+       (§§ 51 et seq. German Fiscal Code or a comparable recognition under the
+       law of their seat), within the scope of their tax-privileged purpose.
+
+    Recovery of bare costs (media, bandwidth, postage) and the acceptance of
+    donations do not render a use commercial.
+
+(6) "Commercial use" means any use not covered by paragraph 5, in particular
+
+    a) any use by or for a business or other profit-oriented entity, including
+       purely internal use with no external effect;
+    b) any use by public authorities, regional and local government, public-law
+       institutions and corporations, armed forces and their subordinate
+       agencies, and by their contractors within the scope of the contract;
+    c) incorporation of the work or parts of it into a product offered for a
+       fee, into a service offered for a fee, or into a hosted offering
+       (SaaS, hosting, API);
+    d) provision of paid services on or with the work, namely consulting,
+       integration, customisation, operation, support and training;
+    e) use in the performance of a paid engagement for a third party;
+    f) use within an advertising-funded or otherwise monetised offering.
+
+(7) "Affiliates" means entities in which the licensee holds, directly or
+    indirectly, more than 50 percent of the voting rights, and entities that
+    control the licensee in that sense.
+
+
+### §2 Grant of rights for non-commercial use
+
+(1) The licensor grants you, for non-commercial use, a non-exclusive, worldwide,
+    perpetual and royalty-free right to
+
+    a) run and use the work for any non-commercial purpose,
+    b) reproduce and store it,
+    c) modify, adapt and combine it with other works,
+    d) make it publicly available and distribute it,
+    e) exploit adaptations under letter c in the same manner.
+
+(2) The grant is subject to the resolutory condition that you comply with §3.
+
+(3) Anyone receiving the work from you acquires their rights directly from the
+    licensor on the terms of this license; you neither need to nor can grant a
+    license of your own.
+
+(4) There is no obligation to publish your own modifications. If you do not
+    distribute them, only §3(1) applies to you.
+
+
+### §3 Conditions of the free-of-charge use
+
+(1) Attribution. The following notice must be reproduced unchanged and legibly:
+
+        SnakeInSpace (Probespiel-Fassung) — Copyright (c) 2026 Riswan Hassen <riswanhassen@proton.me>
+        License: RH-NC-1.0 — non-commercial use free, attribution required,
+        commercial use requires a license.
+
+    It belongs in each of the following places, where such a place exists:
+
+    a) the README or an equivalent entry file;
+    b) the header of every source file containing material from the work
+       (§ 10 German Copyright Act: naming on the copies establishes the
+       presumption of authorship — that is the actual purpose here);
+    c) a place reachable by users within the application: an "About" menu item,
+       help, imprint, footer or splash screen;
+    d) for command-line tools, the output of --version or --license;
+    e) the documentation and every manual;
+    f) every distribution, whether as source, compiled program, image or
+       package, together with the full text of this license.
+
+(2) Share alike. You may distribute the work and adaptations of it only under
+    this license in unmodified form. You may not impose additional or differing
+    terms.
+
+(3) Marking of changes. Adaptations must be identified as such, stating the
+    date, the nature of the change and its author. No impression may be created
+    that an adaptation originates from the licensor.
+
+(4) No additional restrictions. You may not apply legal or technological
+    measures that prevent others from exercising the rights under §2.
+
+(5) No appropriation. You may use the licensor's name, trademarks, logos and
+    other signs only as far as paragraph 1 requires. You may not claim or
+    suggest endorsement, support or involvement by the licensor.
+
+
+### §4 Commercial use
+
+(1) Commercial use is not the subject of this license. No rights for it are
+    granted here.
+
+(2) It is not prohibited; it requires a license. The licensor grants the
+    commercial license on the standard terms set out in §5 and adheres to them
+    as provided in §5(6).
+
+(3) Send enquiries in text form to riswanhassen@proton.me, subject
+    "Commercial license SnakeInSpace (Probespiel-Fassung)". The licensor aims to reply within 14 days.
+
+(4) Until such an agreement is concluded you hold no rights of commercial use.
+    §11 applies.
+
+
+### §5 Standard terms of the commercial license
+
+(1) The total consideration is EUR 19,999.00 net plus statutory VAT, rendered in
+    two tranches of one half each.
+
+(2) Tranche A — cash: EUR 9,999.50 net, due 30 days after conclusion of the
+    agreement.
+
+(3) Tranche B — equity to the value of EUR 9,999.50:
+
+    a) If the licensee's valuation is at least EUR 200,000 — evidenced by a
+       priced financing round within the last 24 months (post-money) or by a
+       valuation accepted by both sides — the licensee transfers shares to the
+       value of EUR 9,999.50 at that valuation.
+    b) If the valuation is below that, or if no such valuation exists, the
+       licensee transfers 5.0 percent of its shares, calculated fully diluted
+       at the time of conclusion.
+    c) At a valuation of EUR 200,000 letters a and b yield the same result; the
+       rule is continuous at its threshold and contains no jump.
+    d) The equity is granted as ordinary shares without obligation to make
+       further contributions and without management authority. The licensor
+       accedes to an existing shareholders' agreement insofar as it does not
+       place him in a worse position than the other minority shareholders.
+    e) Form: the transfer of shares in a German GmbH requires notarisation
+       (§ 15(3) and (4) German Limited Liability Companies Act); for other
+       legal forms the law of the seat applies. Completion therefore always
+       takes place in a separate instrument. To that extent this license does
+       not create a direct transfer obligation but states the terms on which
+       the licensor is prepared to contract.
+    f) Substitute forms, in each case with the licensor's consent: a virtual
+       participation (VSOP) of equivalent economic scope, or settlement of
+       tranche B by a cash payment of EUR 9,999.50 net.
+    g) For entities without transferable shares, in particular sole traders and
+       members of the liberal professions, tranche B is replaced by a cash
+       payment of EUR 9,999.50 net.
+
+(4) Scope of the commercial license: non-exclusive, worldwide, perpetual, for
+    all versions of the work published up to the effective date and for all
+    updates published within twelve months thereafter. It covers the licensee
+    and its affiliates (§1(7)). It does not cover the granting of sublicenses,
+    resale of the work as a standalone product, or distribution as part of a
+    third-party product (OEM); these require a separate agreement. The license
+    is not transferable; in the event of universal succession or the sale of the
+    entire business it passes to the acquirer upon notice to the licensor.
+
+(5) The attribution under §3(1) continues to apply to commercial licensees. A
+    different arrangement may be agreed in the agreement.
+
+(6) The licensor adheres to the terms of this section for 90 days from receipt
+    of an enquiry under §4(3). The version of this license published at the time
+    of receipt governs. The licensor may change the terms for the future.
+
+(7) The agreement is concluded in text form; tranche B is completed in the form
+    required under paragraph 3 letter e.
+
+
+### §6 Contributions
+
+(1) Anyone submitting a contribution to the work to the licensor — source code,
+    bug fix, documentation, translation, design — submits it under this license.
+
+(2) In addition, the contributor grants the licensor, in respect of the
+    contribution, a non-exclusive, unlimited in time, territory and content,
+    royalty-free, transferable and sublicensable right of use, including the
+    right to license the contribution on differing, including commercial, terms.
+    Without this grant a contribution cannot be accepted; otherwise the licensor
+    would be unable to grant commercial licenses for the work as a whole.
+
+(3) The contributor warrants holding the rights granted, in particular that no
+    rights of an employer or client stand in the way.
+
+(4) The contributor's authorship remains unaffected. Contributions are recorded
+    in an AUTHORS or CONTRIBUTORS file.
+
+
+### §7 Third-party material
+
+Components of the work originating from third parties are subject to their own
+license terms, which remain unaffected. Where present, they are identified in a
+THIRD-PARTY-NOTICES file or at the relevant place in the source. This license
+extends solely to the licensor's own material.
+
+
+### §8 Patents
+
+(1) Within the scope of the rights under §2, the licensor grants you a
+    non-exclusive, worldwide, royalty-free right under those of his own patents
+    that would necessarily be infringed by the intended use of the work.
+
+(2) This right terminates automatically if you commence patent infringement
+    proceedings, or comparable proceedings, against the licensor or against
+    users of the work on account of the work.
+
+
+### §9 Warranty and liability
+
+(1) The work is provided free of charge and as is. The licensor warrants neither
+    functionality, fitness for a particular purpose, freedom from defects, nor
+    freedom from third-party rights.
+
+(2) For defects in quality and title the licensor is liable only in the case of
+    fraudulent concealment (§§ 521, 523, 524 German Civil Code).
+
+(3) Otherwise the licensor is liable only for intent and gross negligence.
+
+(4) Liability for damage arising from injury to life, body or health, under the
+    Product Liability Act, in cases of fraud, and to the extent of an expressly
+    assumed guarantee remains unaffected and unlimited in amount.
+
+(5) For commercial licensees the separate agreement governs; until it is
+    concluded, paragraphs 1 to 4 apply.
+
+(6) You indemnify the licensor against third-party claims arising from your use
+    or distribution of the work, except where the licensor is responsible for
+    them.
+
+
+### §10 Termination and cure
+
+(1) If you breach §3, your rights under §2 terminate automatically.
+
+(2) They revive retroactively if you cure the breach within 30 days of becoming
+    aware of it. This cure is available to you once.
+
+(3) Otherwise the licensor may reinstate the rights expressly.
+
+(4) §§ 7, 9, 11 and 12 survive termination.
+
+(5) Rights of third parties who previously received the work lawfully from you
+    remain in force.
+
+
+### §11 Consequences of unlicensed commercial use
+
+(1) Anyone using the work commercially without the agreement required under §4
+    acts without a right of use and infringes the licensor's copyright. The
+    licensor is entitled to the statutory remedies, in particular injunctive
+    relief and damages (§ 97 German Copyright Act), information and accounting
+    (§ 101), and destruction and recall (§ 98).
+
+(2) The information owed covers the nature, start, duration and extent of the
+    use, the number of installations and users, the revenue generated with the
+    work, and the affiliates involved. It is to be provided in verifiable form
+    within 30 days of demand.
+
+(3) The licensor chooses the method of calculating damages. Where damages are
+    calculated by analogy to a reasonable license fee, the standard terms in §5
+    constitute that reasonable fee; they are publicly available, versioned, and
+    applied equally to every enquirer.
+
+(4) The licensor may offer to license the use retroactively against payment
+    under §5. If the user accepts and performs, the claims under paragraph 1
+    lapse for the period concerned.
+
+(5) Further claims, in particular for unjust enrichment (§ 812 German Civil
+    Code) and under competition law, remain unaffected.
+
+
+### §12 Final provisions
+
+(1) The law of the Federal Republic of Germany applies, excluding the UN
+    Convention on Contracts for the International Sale of Goods.
+
+(2) The place of jurisdiction is {{GERICHTSSTAND}}, to the extent permissible
+    and provided that you are a merchant, a legal person under public law or a
+    special fund under public law, or have no general place of jurisdiction in
+    Germany. Mandatory consumer jurisdictions remain unaffected.
+
+(3) Amendments and supplements require text form. There are no oral side
+    agreements.
+
+(4) If a provision is invalid, the remainder of the license stays in force. The
+    invalid provision is replaced by the valid provision that comes closest to
+    its purpose.
+
+(5) The German version governs. Translations serve comprehension only and are
+    not binding.
+
+(6) The licensor may publish new versions of this license. A published state of
+    the work is governed by the version accompanying it; a later state of the
+    work may be used under the version accompanying that state. Later versions
+    do not apply automatically to states already received.
+
+
+### §13 Contact and version
+
+Riswan Hassen, riswanhassen@proton.me
+Version 1.0 of 2026-09-07, SPDX identifier LicenseRef-RH-NC-1.0
+
+Commercial license enquiries: subject "Commercial license SnakeInSpace (Probespiel-Fassung)".
+
+
+APPENDIX A — Attribution notice to copy (plain text)
+
+    SnakeInSpace (Probespiel-Fassung) — Copyright (c) 2026 Riswan Hassen <riswanhassen@proton.me>
+    License: RH-NC-1.0 — non-commercial use free, attribution required,
+    commercial use requires a license. See LICENSE.
+
+
+APPENDIX B — Source file header
+
+    # SPDX-License-Identifier: LicenseRef-RH-NC-1.0
+    # SnakeInSpace (Probespiel-Fassung) — Copyright (c) 2026 Riswan Hassen <riswanhassen@proton.me>
+    # Non-commercial use free with attribution; commercial use requires a
+    # license (LICENSE §4, §5).

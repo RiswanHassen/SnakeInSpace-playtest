@@ -1,0 +1,2 @@
+c39d5e0a4657c1533ee8f4c90cd3b46cf1ce9c8ae9458a9b575102c26c38b93d  SnakeInSpace_0.2.0-playtest_windows_x86_64.zip
+9be30966a114aa1dd21361ea3f102e72b354bbc198c5f9937403d61ba515fe54  SnakeInSpace_0.2.0-playtest_linux_x86_64.tar.gz

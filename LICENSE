@@ -1,0 +1,378 @@
+RH-NC-1.0 — Nicht-kommerzielle Lizenz mit Namensnennung
+========================================================
+
+Werk:        SnakeInSpace (Probespiel-Fassung)
+Copyright:   (c) 2026 Riswan Hassen <riswanhassen@proton.me>
+Lizenz:      RH-NC-1.0
+SPDX:        LicenseRef-RH-NC-1.0
+Fassung:     1.0 vom 2026-09-07
+Sprache:     Deutsch (maßgeblich). Eine englische Übersetzung liegt als
+             LICENSE.en bei und dient allein dem Verständnis.
+
+
+VORBEMERKUNG (kein Bestandteil der Lizenzbedingungen)
+
+Dies ist eine Source-Available-Lizenz, keine Open-Source-Lizenz im Sinne der
+Open Source Definition und keine Freie-Software-Lizenz. Der Quelltext ist
+offen, die nicht-kommerzielle Nutzung ist unentgeltlich und weitreichend, die
+kommerzielle Nutzung bedarf einer gesonderten Lizenz zu den in §5 festgelegten
+Konditionen. Die Lizenz ist mit Copyleft-Lizenzen wie der GPL nicht vereinbar;
+Werkteile unter dieser Lizenz können nicht in GPL-Werke übernommen werden.
+
+Der Grundgedanke in einem Satz: Wer das Werk benutzt, lernt, verändert und
+weitergibt, soll das frei tun dürfen — wer damit Geld verdient, beteiligt den
+Urheber.
+
+
+### §1 Begriffe
+
+(1) "Werk" ist die Software SnakeInSpace (Probespiel-Fassung) einschließlich Quelltext, Dokumentation,
+    Konfiguration, Beispiel- und Gestaltungsdateien, in jeder Fassung, der diese
+    Lizenz beiliegt, sowie jede Bearbeitung davon.
+
+(2) "Lizenzgeber" ist Riswan Hassen, erreichbar unter riswanhassen@proton.me.
+
+(3) "Sie" ist jede natürliche oder juristische Person, die von den Rechten aus
+    dieser Lizenz Gebrauch macht.
+
+(4) "Credits" sind die Stellen, an denen ein Werk üblicherweise seine Herkunft
+    ausweist; §3 Absatz 1 zählt sie abschließend auf.
+
+(5) "Nicht-kommerzielle Nutzung" ist die Nutzung durch
+
+    a) natürliche Personen zu privaten Zwecken, einschließlich Lernen,
+       Ausprobieren und eigener Weiterentwicklung;
+    b) Schulen, Hochschulen und vergleichbare Bildungseinrichtungen in Lehre,
+       Studium und Ausbildung;
+    c) Forschung, soweit sie nicht als Auftrags- oder Kooperationsforschung von
+       einem Unternehmen finanziert wird und soweit die Ergebnisse nicht
+       ausschließlich einem Unternehmen zugutekommen;
+    d) Körperschaften, die als gemeinnützig, mildtätig oder kirchlich anerkannt
+       sind (§§ 51 ff. AO oder eine vergleichbare Anerkennung nach dem Recht
+       ihres Sitzes), im Rahmen ihres steuerbegünstigten Zwecks.
+
+    Die Erstattung reiner Selbstkosten (Datenträger, Bandbreite, Portokosten)
+    und die Entgegennahme von Spenden machen eine Nutzung nicht kommerziell.
+
+(6) "Kommerzielle Nutzung" ist jede Nutzung, die nicht unter Absatz 5 fällt,
+    insbesondere
+
+    a) jede Nutzung durch oder für ein Unternehmen oder einen sonstigen auf
+       Gewinnerzielung gerichteten Rechtsträger, einschließlich der rein
+       innerbetrieblichen Nutzung ohne Außenwirkung;
+    b) jede Nutzung durch Behörden, Gebietskörperschaften, Anstalten und
+       Körperschaften des öffentlichen Rechts, Streitkräfte und ihre
+       nachgeordneten Stellen sowie durch deren Auftragnehmer im Rahmen des
+       Auftrags;
+    c) die Aufnahme des Werks oder von Teilen davon in ein entgeltliches
+       Produkt, in eine entgeltliche Dienstleistung oder in einen entgeltlich
+       angebotenen Betrieb als Dienst (SaaS, Hosting, API);
+    d) die Erbringung entgeltlicher Leistungen am oder mit dem Werk, namentlich
+       Beratung, Integration, Anpassung, Betrieb, Support und Schulung;
+    e) die Nutzung zur Erfüllung eines entgeltlichen Auftrags Dritter;
+    f) die Nutzung in einem werbe- oder anderweitig monetarisierten Angebot.
+
+(7) "Verbundene Unternehmen" sind Unternehmen, an denen der Lizenznehmer
+    unmittelbar oder mittelbar mehr als 50 Prozent der Stimmrechte hält, sowie
+    Unternehmen, die den Lizenznehmer in diesem Sinne beherrschen.
+
+
+### §2 Rechteeinräumung für die nicht-kommerzielle Nutzung
+
+(1) Der Lizenzgeber räumt Ihnen für die nicht-kommerzielle Nutzung ein
+    einfaches, weltweites, zeitlich und räumlich unbeschränktes, unentgeltliches
+    Recht ein, das Werk
+
+    a) auszuführen und zu jedem nicht-kommerziellen Zweck zu nutzen,
+    b) zu vervielfältigen und zu speichern,
+    c) zu bearbeiten, umzugestalten und mit anderen Werken zu verbinden,
+    d) öffentlich zugänglich zu machen und zu verbreiten,
+    e) Bearbeitungen nach Buchstabe c in gleicher Weise zu verwerten.
+
+(2) Die Rechteeinräumung steht unter der auflösenden Bedingung, dass Sie die
+    Bedingungen des §3 einhalten.
+
+(3) Wer das Werk von Ihnen erhält, erwirbt seine Rechte unmittelbar vom
+    Lizenzgeber zu den Bedingungen dieser Lizenz; Sie müssen und können ihm
+    keine eigene Lizenz erteilen.
+
+(4) Eine Pflicht zur Veröffentlichung eigener Bearbeitungen besteht nicht.
+    Wer sie nicht weitergibt, unterliegt allein §3 Absatz 1.
+
+
+### §3 Bedingungen der unentgeltlichen Nutzung
+
+(1) Namensnennung. Der folgende Hinweis ist unverändert und gut lesbar
+    wiederzugeben:
+
+        SnakeInSpace (Probespiel-Fassung) — Copyright (c) 2026 Riswan Hassen <riswanhassen@proton.me>
+        Lizenz: RH-NC-1.0 — nicht-kommerzielle Nutzung frei, Namensnennung
+        erforderlich, kommerzielle Nutzung lizenzpflichtig.
+
+    Er gehört, soweit die jeweilige Stelle vorhanden ist, an jede der folgenden:
+
+    a) in die README oder eine gleichwertige Einstiegsdatei;
+    b) in den Kopf jeder Quelltextdatei, die Werkteile enthält (§ 10 UrhG:
+       die Nennung auf den Vervielfältigungsstücken begründet die Vermutung
+       der Urheberschaft — hier liegt ihr eigentlicher Zweck);
+    c) in eine für Nutzer erreichbare Stelle der Anwendung: Menüpunkt "Über",
+       Hilfe, Impressum, Fußzeile oder Startbildschirm;
+    d) bei Kommandozeilenwerkzeugen in die Ausgabe von --version oder
+       --license;
+    e) in die Dokumentation und in jedes Handbuch;
+    f) in jede Weitergabe, gleich ob als Quelltext, als übersetztes Programm,
+       als Abbild oder als Paket, zusammen mit dem vollständigen Text dieser
+       Lizenz.
+
+(2) Weitergabe unter gleichen Bedingungen. Sie dürfen das Werk und Bearbeitungen
+    davon ausschließlich unter dieser Lizenz in unveränderter Fassung weitergeben.
+    Zusätzliche oder abweichende Bedingungen dürfen Sie nicht auferlegen.
+
+(3) Kennzeichnung von Änderungen. Bearbeitungen sind als solche kenntlich zu
+    machen, mit Datum, Art der Änderung und Urheber der Änderung. Es darf nicht
+    der Eindruck entstehen, eine Bearbeitung stamme vom Lizenzgeber.
+
+(4) Keine zusätzlichen Beschränkungen. Sie dürfen keine rechtlichen oder
+    technischen Maßnahmen ergreifen, die andere an der Ausübung der Rechte aus
+    §2 hindern.
+
+(5) Keine Vereinnahmung. Name, Marken, Logos und sonstige Kennzeichen des
+    Lizenzgebers dürfen Sie nur benutzen, soweit Absatz 1 dies verlangt. Eine
+    Billigung, Unterstützung oder Beteiligung des Lizenzgebers dürfen Sie nicht
+    behaupten oder nahelegen.
+
+
+### §4 Kommerzielle Nutzung
+
+(1) Die kommerzielle Nutzung ist nicht Gegenstand dieser Lizenz. Rechte hierfür
+    werden durch diese Lizenz nicht eingeräumt.
+
+(2) Sie ist nicht untersagt, sondern lizenzpflichtig. Der Lizenzgeber erteilt
+    die kommerzielle Lizenz zu den in §5 festgelegten Standardkonditionen; er
+    hält an ihnen nach Maßgabe von §5 Absatz 6 fest.
+
+(3) Anfragen richten Sie in Textform an riswanhassen@proton.me, Betreff
+    "Kommerzielle Lizenz SnakeInSpace (Probespiel-Fassung)". Der Lizenzgeber strebt eine Antwort
+    binnen 14 Tagen an.
+
+(4) Bis zum Abschluss einer solchen Vereinbarung stehen Ihnen keine Rechte zur
+    kommerziellen Nutzung zu. §11 gilt.
+
+
+### §5 Standardkonditionen der kommerziellen Lizenz
+
+(1) Die Gesamtvergütung beträgt 19.999,00 EUR netto zuzüglich der gesetzlichen
+    Umsatzsteuer und wird je zur Hälfte in zwei Tranchen erbracht.
+
+(2) Tranche A — Barvergütung: 9.999,50 EUR netto, fällig 30 Tage nach Abschluss
+    der Vereinbarung.
+
+(3) Tranche B — Beteiligung im Gegenwert von 9.999,50 EUR:
+
+    a) Beträgt die Bewertung des Lizenznehmers mindestens 200.000 EUR — belegt
+       durch eine preisbildende Finanzierungsrunde der letzten 24 Monate
+       (Post-Money) oder durch eine von beiden Seiten anerkannte Bewertung —,
+       so überträgt der Lizenznehmer Geschäftsanteile oder Aktien im Gegenwert
+       von 9.999,50 EUR zu dieser Bewertung.
+    b) Liegt die Bewertung darunter oder besteht keine solche Bewertung, so
+       überträgt der Lizenznehmer 5,0 Prozent seiner Anteile, berechnet voll
+       verwässert im Zeitpunkt des Abschlusses.
+    c) Bei einer Bewertung von 200.000 EUR führen die Buchstaben a und b zum
+       selben Ergebnis; die Regel ist an ihrer Grenze stetig und enthält keinen
+       Sprung.
+    d) Die Beteiligung wird als gewöhnlicher Anteil ohne Nachschusspflicht und
+       ohne Geschäftsführungsbefugnis gewährt. Der Lizenzgeber tritt einer
+       bestehenden Gesellschaftervereinbarung bei, soweit sie ihn nicht
+       schlechter stellt als die übrigen Minderheitsgesellschafter.
+    e) Form: Die Übertragung von Geschäftsanteilen einer GmbH bedarf der
+       notariellen Beurkundung (§ 15 Absatz 3 und 4 GmbHG); bei anderen
+       Rechtsformen gilt das jeweilige Sitzrecht. Der Vollzug erfolgt deshalb
+       stets in einer gesonderten Urkunde. Diese Lizenz begründet insoweit
+       keine unmittelbare Übertragungspflicht, sondern legt die Konditionen
+       fest, zu denen der Lizenzgeber abzuschließen bereit ist.
+    f) Ersatzformen, jeweils mit Zustimmung des Lizenzgebers: eine virtuelle
+       Beteiligung (VSOP) gleichen wirtschaftlichen Umfangs oder die Ablösung
+       der Tranche B durch eine Barzahlung von 9.999,50 EUR netto.
+    g) Bei Rechtsträgern ohne übertragbare Anteile, insbesondere bei
+       Einzelunternehmen und Freiberuflern, tritt an die Stelle der Tranche B
+       eine Barzahlung von 9.999,50 EUR netto.
+
+(4) Umfang der kommerziellen Lizenz: einfach, weltweit, unbefristet, für alle
+    bis zum Wirksamwerden veröffentlichten Fassungen des Werks sowie für alle
+    innerhalb von zwölf Monaten danach veröffentlichten Aktualisierungen. Sie
+    gilt für den Lizenznehmer und seine verbundenen Unternehmen (§1 Absatz 7).
+    Nicht umfasst sind die Erteilung von Unterlizenzen, die Weiterveräußerung
+    des Werks als eigenständiges Produkt und die Weitergabe als Bestandteil
+    eines fremden Produkts (OEM); hierfür bedarf es einer gesonderten
+    Vereinbarung. Die Lizenz ist nicht übertragbar; im Fall der
+    Gesamtrechtsnachfolge oder der Veräußerung des gesamten Geschäftsbetriebs
+    geht sie mit Anzeige an den Lizenzgeber auf den Erwerber über.
+
+(5) Die Namensnennung nach §3 Absatz 1 gilt auch für den kommerziellen
+    Lizenznehmer fort. Eine abweichende Regelung kann in der Vereinbarung
+    getroffen werden.
+
+(6) Der Lizenzgeber hält an den Konditionen dieses Paragraphen 90 Tage ab
+    Zugang einer Anfrage nach §4 Absatz 3 fest. Maßgeblich ist die im Zeitpunkt
+    des Zugangs veröffentlichte Fassung dieser Lizenz. Für die Zukunft kann der
+    Lizenzgeber die Konditionen ändern.
+
+(7) Die Vereinbarung wird in Textform geschlossen; der Vollzug der Tranche B
+    erfolgt in der nach Absatz 3 Buchstabe e erforderlichen Form.
+
+
+### §6 Beiträge Dritter
+
+(1) Wer dem Lizenzgeber einen Beitrag zum Werk übermittelt — Quelltext,
+    Fehlerbehebung, Dokumentation, Übersetzung, Gestaltung —, stellt ihn unter
+    diese Lizenz.
+
+(2) Zusätzlich räumt der Beitragende dem Lizenzgeber an seinem Beitrag ein
+    einfaches, zeitlich, räumlich und inhaltlich unbeschränktes, unentgeltliches,
+    übertragbares und unterlizenzierbares Nutzungsrecht ein, einschließlich des
+    Rechts, den Beitrag zu abweichenden, auch kommerziellen Bedingungen zu
+    lizenzieren. Ohne diese Einräumung kann ein Beitrag nicht aufgenommen werden;
+    andernfalls wäre der Lizenzgeber an der Erteilung kommerzieller Lizenzen für
+    das Gesamtwerk gehindert.
+
+(3) Der Beitragende versichert, über die eingeräumten Rechte zu verfügen,
+    insbesondere dass keine Rechte eines Arbeitgebers oder Auftraggebers
+    entgegenstehen.
+
+(4) Die Urheberschaft des Beitragenden bleibt unberührt. Beiträge werden in einer
+    Datei AUTHORS oder CONTRIBUTORS verzeichnet.
+
+
+### §7 Werkteile Dritter
+
+Bestandteile des Werks, die von Dritten stammen, unterliegen ihren eigenen
+Lizenzbedingungen; diese bleiben unberührt. Sie sind, soweit vorhanden, in einer
+Datei THIRD-PARTY-NOTICES oder an der jeweiligen Stelle im Quelltext
+gekennzeichnet. Diese Lizenz erstreckt sich ausschließlich auf die Werkteile des
+Lizenzgebers.
+
+
+### §8 Patente
+
+(1) Der Lizenzgeber räumt Ihnen im Umfang der Rechte aus §2 ein einfaches,
+    weltweites, unentgeltliches Recht an denjenigen eigenen Patenten ein, die
+    durch die bestimmungsgemäße Nutzung des Werks zwangsläufig verletzt würden.
+
+(2) Dieses Recht erlischt automatisch, wenn Sie gegen den Lizenzgeber oder gegen
+    Nutzer des Werks wegen des Werks eine Patentverletzungsklage oder ein
+    entsprechendes Verfahren einleiten.
+
+
+### §9 Gewährleistung und Haftung
+
+(1) Das Werk wird unentgeltlich und wie besehen überlassen. Der Lizenzgeber sagt
+    weder Funktionsfähigkeit, Eignung für einen bestimmten Zweck, Fehlerfreiheit
+    noch Freiheit von Rechten Dritter zu.
+
+(2) Für Sach- und Rechtsmängel haftet der Lizenzgeber nur bei arglistigem
+    Verschweigen (§§ 521, 523, 524 BGB).
+
+(3) Im Übrigen haftet der Lizenzgeber nur für Vorsatz und grobe Fahrlässigkeit.
+
+(4) Unberührt und der Höhe nach unbeschränkt bleibt die Haftung für Schäden aus
+    der Verletzung des Lebens, des Körpers oder der Gesundheit, nach dem
+    Produkthaftungsgesetz, bei Arglist sowie im Umfang einer ausdrücklich
+    übernommenen Garantie.
+
+(5) Für kommerzielle Lizenznehmer gelten die Regelungen der gesonderten
+    Vereinbarung; bis zu deren Abschluss gelten die Absätze 1 bis 4.
+
+(6) Sie stellen den Lizenzgeber von Ansprüchen Dritter frei, die aus Ihrer
+    Nutzung oder Weitergabe des Werks entstehen, soweit der Lizenzgeber sie
+    nicht zu vertreten hat.
+
+
+### §10 Beendigung und Heilung
+
+(1) Verstoßen Sie gegen §3, erlöschen Ihre Rechte aus §2 automatisch.
+
+(2) Sie leben rückwirkend wieder auf, wenn Sie den Verstoß innerhalb von 30
+    Tagen ab Kenntnis beseitigen. Diese Heilung steht Ihnen einmal zu.
+
+(3) Im Übrigen kann der Lizenzgeber die Rechte ausdrücklich wieder einräumen.
+
+(4) Die §§ 7, 9, 11 und 12 gelten über das Erlöschen hinaus fort.
+
+(5) Rechte Dritter, die das Werk zuvor rechtmäßig von Ihnen erhalten haben,
+    bleiben bestehen.
+
+
+### §11 Rechtsfolgen unerlaubter kommerzieller Nutzung
+
+(1) Wer das Werk ohne die nach §4 erforderliche Vereinbarung kommerziell nutzt,
+    handelt ohne Nutzungsrecht und verletzt das Urheberrecht des Lizenzgebers.
+    Diesem stehen die gesetzlichen Ansprüche zu, insbesondere auf Unterlassung
+    und Schadensersatz (§ 97 UrhG), auf Auskunft und Rechnungslegung
+    (§ 101 UrhG) sowie auf Vernichtung und Rückruf (§ 98 UrhG).
+
+(2) Die Auskunft umfasst Art, Beginn, Dauer und Umfang der Nutzung, die Zahl der
+    Installationen und Nutzer, die mit dem Werk erzielten Umsätze sowie die
+    beteiligten verbundenen Unternehmen. Sie ist in prüffähiger Form binnen 30
+    Tagen nach Aufforderung zu erteilen.
+
+(3) Der Lizenzgeber wählt die Art der Schadensberechnung. Berechnet er den
+    Schaden nach der Lizenzanalogie, so bilden die Standardkonditionen des §5
+    die angemessene Vergütung; sie sind öffentlich einsehbar, versioniert und
+    werden gegenüber jedem Interessenten gleich gehandhabt.
+
+(4) Der Lizenzgeber kann anbieten, die Nutzung gegen Zahlung nach §5 nachträglich
+    zu lizenzieren. Nimmt der Nutzer dieses Angebot an und erfüllt es, entfallen
+    die Ansprüche aus Absatz 1 für den zurückliegenden Zeitraum.
+
+(5) Weitergehende Ansprüche, namentlich aus ungerechtfertigter Bereicherung
+    (§ 812 BGB) und aus dem Wettbewerbsrecht, bleiben unberührt.
+
+
+### §12 Schlussbestimmungen
+
+(1) Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des
+    UN-Kaufrechts.
+
+(2) Gerichtsstand ist {{GERICHTSSTAND}}, soweit dies zulässig ist und Sie
+    Kaufmann, juristische Person des öffentlichen Rechts oder öffentlich-
+    rechtliches Sondervermögen sind oder keinen allgemeinen Gerichtsstand in
+    Deutschland haben. Zwingende Verbrauchergerichtsstände bleiben unberührt.
+
+(3) Änderungen und Ergänzungen bedürfen der Textform. Mündliche Nebenabreden
+    bestehen nicht.
+
+(4) Ist eine Bestimmung unwirksam, bleibt die Lizenz im Übrigen wirksam. An die
+    Stelle der unwirksamen Bestimmung tritt diejenige wirksame Regelung, die dem
+    verfolgten Zweck am nächsten kommt.
+
+(5) Maßgeblich ist die deutsche Fassung. Übersetzungen dienen dem Verständnis
+    und sind unverbindlich.
+
+(6) Der Lizenzgeber kann neue Fassungen dieser Lizenz veröffentlichen. Für einen
+    veröffentlichten Werkstand gilt die ihm beiliegende Fassung; ein späterer
+    Werkstand ist unter der ihm jeweils beiliegenden Fassung nutzbar. Eine
+    automatische Geltung späterer Fassungen für bereits erhaltene Werkstände
+    besteht nicht.
+
+
+### §13 Kontakt und Fassungsstand
+
+Riswan Hassen, riswanhassen@proton.me
+Fassung 1.0 vom 2026-09-07, SPDX-Kennung LicenseRef-RH-NC-1.0
+
+Anfragen zur kommerziellen Lizenz: Betreff "Kommerzielle Lizenz SnakeInSpace (Probespiel-Fassung)".
+
+
+ANHANG A — Namensnennung zum Kopieren (Klartext)
+
+    SnakeInSpace (Probespiel-Fassung) — Copyright (c) 2026 Riswan Hassen <riswanhassen@proton.me>
+    Lizenz: RH-NC-1.0 — nicht-kommerzielle Nutzung frei, Namensnennung
+    erforderlich, kommerzielle Nutzung lizenzpflichtig. Siehe LICENSE.
+
+
+ANHANG B — Kopfzeile für Quelltextdateien
+
+    # SPDX-License-Identifier: LicenseRef-RH-NC-1.0
+    # SnakeInSpace (Probespiel-Fassung) — Copyright (c) 2026 Riswan Hassen <riswanhassen@proton.me>
+    # Nicht-kommerzielle Nutzung frei bei Namensnennung; kommerzielle Nutzung
+    # lizenzpflichtig (LICENSE §4, §5).
