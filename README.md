@@ -5,7 +5,12 @@ Der Quellcode des Spiels ist nicht enthalten. Aktuelle Fassung: **0.2.0-playtest
 
 ## Schnellstart
 
-Ein Befehl lädt das Paket, prüft die Prüfsumme, prüft die Voraussetzungen und startet das Spiel.
+**Windows, ohne Konsole:** [SnakeInSpace-0.2.0-playtest-Setup.exe](https://github.com/RiswanHassen/SnakeInSpace-playtest/releases/download/v0.2.0-playtest/SnakeInSpace-0.2.0-playtest-Setup.exe)
+herunterladen und doppelklicken. Der Installer erklärt, was er tut, prüft die SHA-256-Prüfsumme der Spieldatei, prüft den
+Vulkan-Treiber (und bietet an, die Treiberseite zu öffnen), legt Verknüpfungen an und startet das Spiel. Keine
+Administratorrechte. Windows SmartScreen warnt bei unsignierten Programmen: „Weitere Informationen“ → „Trotzdem ausführen“.
+
+**Mit Konsole:** ein Befehl lädt das Paket, prüft die Prüfsumme, prüft die Voraussetzungen und startet das Spiel.
 
 **Linux** (Terminal):
 ```bash
