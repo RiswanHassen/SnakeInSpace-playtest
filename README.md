@@ -1,11 +1,11 @@
 # SnakeInSpace — Probespiel
 
 Dieses Repo verteilt nur die **Probespiel-Fassung** von SnakeInSpace (Mechanik-Prototyp, Godot 4.4) samt Anleitung.
-Der Quellcode des Spiels ist nicht enthalten. Aktuelle Fassung: **0.2.0-playtest** (2026-12-08).
+Der Quellcode des Spiels ist nicht enthalten. Aktuelle Fassung: **0.3.0-playtest** (2026-12-10).
 
 ## Schnellstart
 
-**Windows, ohne Konsole:** [SnakeInSpace-0.2.0-playtest-Setup.exe](https://github.com/RiswanHassen/SnakeInSpace-playtest/releases/download/v0.2.0-playtest/SnakeInSpace-0.2.0-playtest-Setup.exe)
+**Windows, ohne Konsole:** [SnakeInSpace-0.3.0-playtest-Setup.exe](https://github.com/RiswanHassen/SnakeInSpace-playtest/releases/download/v0.3.0-playtest/SnakeInSpace-0.3.0-playtest-Setup.exe)
 herunterladen und doppelklicken. Der Installer erklärt, was er tut, prüft die SHA-256-Prüfsumme der Spieldatei, prüft den
 Vulkan-Treiber (und bietet an, die Treiberseite zu öffnen), legt Verknüpfungen an und startet das Spiel. Keine
 Administratorrechte. Windows SmartScreen warnt bei unsignierten Programmen: „Weitere Informationen“ → „Trotzdem ausführen“.
@@ -30,6 +30,13 @@ Was die Startskripte tun: unter Linux prüfen sie 64 Bit, Vulkan-Treiber und feh
 nur nach Rückfrage per `apt`/`dnf` nach; unter Windows prüfen sie 64 Bit und Vulkan und nennen bei Bedarf die
 Treiberquelle. Nichts wird ohne Nachfrage installiert.
 
+## Was ist neu in 0.3.0
+
+- Das Ruckeln bei langen Spuren ist weg (Spur-Datenhaltung neu, Kosten je Tick unabhängig von der Länge).
+- Spur wächst 100 m je Ring bis Ring 6, danach Verdopplung bis zum Deckel; Tempo höher und schneller steigend; Arena 450 m.
+- Startbildschirm: `←`/`→` Arena-Radius, `1`–`3` Leistungsprofil, `P` Leistungstest, der den Rechner misst und das Profil wählt.
+- Ringe spawnen um das Geschehen und werden mehr; Marker für alle Ringe; Nachbrenner auf `Tab`; Maus schneller.
+
 ## Lizenz
 
 RH-NC-1.0 (`LICENSE`, englische Fassung `LICENSE.en` unverbindlich): nicht-kommerzielle Nutzung frei unter Namensnennung,
@@ -39,7 +46,7 @@ kommerzielle Nutzung lizenzpflichtig. Für ein Probespiel heißt das: spielen, w
 
 # Anleitung
 
-Prototyp-Fassung **0.2.0-playtest** (Stand 2026-12-08). Kein Installer nötig: entpacken, starten.
+Prototyp-Fassung **0.3.0-playtest** (Stand 2026-12-08). Kein Installer nötig: entpacken, starten.
 Es handelt sich um einen Mechanik-Prototyp ohne Ton und ohne Optionsmenü.
 
 ## Starten

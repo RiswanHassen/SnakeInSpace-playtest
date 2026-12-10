@@ -2,8 +2,8 @@
 # lokal:  liegt SnakeInSpace.exe neben diesem Skript, wird sie direkt gestartet.
 # remote: sonst wird das Paket von $BaseUrl geladen, per SHA-256 geprueft und nach %LOCALAPPDATA%\SnakeInSpace entpackt.
 $ErrorActionPreference = "Stop"
-$BaseUrl = if ($env:SNAKE_BASE_URL) { $env:SNAKE_BASE_URL } else { "https://github.com/RiswanHassen/SnakeInSpace-playtest/releases/download/v0.2.0-playtest" }
-$Version = "0.2.0-playtest"
+$BaseUrl = if ($env:SNAKE_BASE_URL) { $env:SNAKE_BASE_URL } else { "https://github.com/RiswanHassen/SnakeInSpace-playtest/releases/download/v0.3.0-playtest" }
+$Version = "0.3.0-playtest"
 $Pkg = "SnakeInSpace_${Version}_windows_x86_64"
 $InstallDir = Join-Path $env:LOCALAPPDATA "SnakeInSpace"
 $Here = if ($PSScriptRoot) { $PSScriptRoot } else { (Get-Location).Path }

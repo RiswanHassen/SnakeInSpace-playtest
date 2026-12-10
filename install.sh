@@ -4,8 +4,8 @@
 #   lokal:  liegt SnakeInSpace.x86_64 neben diesem Skript, wird es direkt gestartet.
 #   remote: sonst wird das Paket von BASE_URL geladen, per SHA-256 geprüft und nach ~/SnakeInSpace entpackt.
 set -u
-BASE_URL="${SNAKE_BASE_URL:-https://github.com/RiswanHassen/SnakeInSpace-playtest/releases/download/v0.2.0-playtest}"
-VERSION="0.2.0-playtest"
+BASE_URL="${SNAKE_BASE_URL:-https://github.com/RiswanHassen/SnakeInSpace-playtest/releases/download/v0.3.0-playtest}"
+VERSION="0.3.0-playtest"
 PKG="SnakeInSpace_${VERSION}_linux_x86_64"
 INSTALL_DIR="${HOME}/SnakeInSpace"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" 2>/dev/null && pwd || pwd)"
